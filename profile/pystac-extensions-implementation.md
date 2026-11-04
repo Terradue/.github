@@ -9,6 +9,7 @@
 | [pystac-ext-generator](https://github.com/Terradue/pystac-ext-generator) | Python CLI that generates an independently importable, typed PySTAC extension module from a STAC Extension JSON Schema | [Doc](https://terradue.github.io/pystac-ext-generator/) |
 | [pystac-ext-insar](https://github.com/Terradue/pystac-ext-insar) | Pystac implementation of the insar STAC extension | [Docs](https://terradue.github.io/pystac-ext-insar/) |
 | [pystac-ext-ogc-record](https://github.com/Terradue/pystac-ext-ogc-record) | OGC API Records adapter for PySTAC | [Docs](https://terradue.github.io/pystac-ext-ogc-record/) |
+| [pystac-ext-order](https://github.com/Terradue/pystac-ext-order) | Pystac implementation of the Order STAC extension | [Docs](https://terradue.github.io/pystac-ext-order/) |
 | [pystac-ext-osc](https://github.com/Terradue/pystac-ext-osc) | Pystac implementation of the Open Science Catalogue STAC extension | [Docs](https://terradue.github.io/pystac-ext-osc/) |
 | [pystac-ext-processing](https://github.com/Terradue/pystac-ext-processing) | Python implementation of the STAC Processing Extension Specification | [Docs](https://terradue.github.io/pystac-ext-processing/) |
 | [pystac-ext-product](https://github.com/Terradue/pystac-ext-product) | Python implementation of the STAC Product Extension Specification for pystac | [Docs](https://terradue.github.io/pystac-ext-product/) |
