@@ -2,6 +2,7 @@
 
 | Project | What it provides | Documentation |
 | --- | --- | --- |
+| [stac-api-protocol](https://github.com/Terradue/stac-api-protocol) | A Python FastAPI HTTP adapter for STAC API Core, Item Search, Features and Collections. | [Docs](https://terradue.github.io/stac-api-protocol/) |
 | [pystac-ext-access](https://github.com/Terradue/pystac-ext-access) | Python implementation of the STAC Access Extension Specification for pystac | [Docs](https://terradue.github.io/pystac-ext-access/) |
 | [pystac-ext-aeronet](https://github.com/Terradue/pystac-ext-aeronet) | Pystac implementation of the aeronet-stac-extension STAC extension | [Docs](https://terradue.github.io/pystac-ext-aeronet/) |
 | [pystac-ext-application](https://github.com/Terradue/pystac-ext-application) | Pystac implementation of the Application STAC extension | [Docs](https://terradue.github.io/pystac-ext-application/) |
